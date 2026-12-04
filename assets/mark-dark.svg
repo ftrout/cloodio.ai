@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="180.75 215 594 594" width="594" height="594" role="img" aria-label="Cloodio ring mark (for dark backgrounds)">
+<title>Cloodio ring mark (for dark backgrounds)</title>
+<defs>
+<linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="690" y1="215" x2="215" y2="809"><stop offset="0" stop-color="#8B84D7"/><stop offset="1" stop-color="#825DC7"/></linearGradient>
+</defs>
+<path d="M688.24 341.81 A245 245 0 1 0 688.24 682.19" fill="none" stroke="url(#ring)" stroke-width="104" stroke-linecap="round"/><circle cx="548" cy="512" r="64" fill="#D9D9D6"/>
+</svg>
